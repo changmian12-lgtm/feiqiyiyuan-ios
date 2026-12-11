@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Xcode 编译产物（不要上传，GitHub Actions 会自己编译）
+build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Xcode 个人设置
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.xcarchive
+
+# 注意：下面这些不要忽略 —— 共享 scheme 必须上传，
+# 否则 GitHub Actions 找不到 FeiQiYiYuan 这个 scheme。
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/xcshareddata/xcschemes/
+!*.xcodeproj/xcshareddata/xcschemes/*.xcscheme
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods / Carthage（本项目没用，留着防手滑）
+Pods/
+Carthage/Build/
+
+# 证书和密钥，永远不要传到 GitHub
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
